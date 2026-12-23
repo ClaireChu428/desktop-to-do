@@ -6,11 +6,17 @@ Desktop To-do 是一款 Mac 桌面待办工具。打开半透明的小窗，就�
 
 **无需注册 · 数据保存在本机 · 英文界面，中文使用指南**
 
-> **首个公开版正在准备中。** 本文介绍计划发布的功能，面向 Apple M 系列芯片的 Mac，目标系统为 macOS 14 或更新版本。新版安装包尚未发布。
+<p align="center"><a href="https://github.com/ClaireChu428/desktop-to-do/releases/download/v1.0.0-beta.1/Desktop-To-do-Mac-Apple-Silicon.zip"><img src="download-mac.svg" width="296" alt="下载 Desktop To-do for Mac"></a></p>
+
+<p align="center">测试版 1.0.0 Beta 1 · Apple M 系列芯片 · macOS 14 或更新版本</p>
 
 <p align="center"><img src="docs/images/desktop.gif" width="940" alt="半透明清单浮在网页上方，点击右上角的星星收起清单，再点一次展开"></p>
 
 [功能演示](#功能演示) · [下载安装](#下载与安装) · [数据备份](#如何备份)
+
+### 我是怎么做出这个 App 的？
+
+我用 **Vibe Coding（自然语言编程）** 做了 Desktop To-do。我负责产品设计、界面和交互，通过对话把想法告诉 **OpenAI Codex**，由它生成和修改代码。我在自己的 Mac 上试用，再把不顺手的地方反馈给它，一起调整到现在的样子。
 
 ## 可以用它做什么？
 
@@ -116,9 +122,9 @@ Desktop To-do 是一款 Mac 桌面待办工具。打开半透明的小窗，就�
 
 ## 下载与安装
 
-发布后，安装包会放在本项目的 **Releases（版本下载）** 页面。普通用户下载 ZIP 安装包即可，无需下载源代码或安装开发工具。
+**[⬇ 下载 Mac 安装包（ZIP，约 3.9 MB）](https://github.com/ClaireChu428/desktop-to-do/releases/download/v1.0.0-beta.1/Desktop-To-do-Mac-Apple-Silicon.zip)**
 
-请在 **Assets（附件）** 里选择 `Desktop-To-do-Mac-Apple-Silicon.zip`。标有 **Source code** 的文件是给开发者用的源码。
+也可以前往 [版本下载页](https://github.com/ClaireChu428/desktop-to-do/releases/tag/v1.0.0-beta.1)，在 **Assets（附件）** 里选择 `Desktop-To-do-Mac-Apple-Silicon.zip`。标有 **Source code** 的文件是给开发者用的源码。
 
 ### 你的电脑能用吗？
 
@@ -180,7 +186,7 @@ Desktop To-do 是一款 Mac 桌面待办工具。打开半透明的小窗，就�
 
 ## 音乐与素材
 
-公开版计划使用两段由作者通过 **Suno** 生成的 AI 音乐，两段都经过裁剪和轻度降噪。
+这个测试版使用两段由作者通过 **Suno** 生成的 AI 音乐，两段都经过裁剪和轻度降噪。
 
 - 打卡庆祝音乐约 **5.1 秒**，与星星动画同步。
 - 专注结束铃声约 **11.6 秒**，到时循环播放，直至停止提醒。
@@ -189,7 +195,7 @@ Desktop To-do 是一款 Mac 桌面待办工具。打开半透明的小窗，就�
 
 ## 遇到问题或想提建议？
 
-项目发布后，欢迎通过 **Issues（问题反馈）** 告诉我们：
+欢迎通过 **Issues（问题反馈）** 告诉我们：
 
 1. 你的 Mac 芯片型号和 macOS 版本。
 2. 使用的 App 版本。
